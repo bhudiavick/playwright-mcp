@@ -1,0 +1,25 @@
+# Node
+node_modules/
+dist/
+.env
+.env.*
+.DS_Store
+package-lock.json
+
+# Playwright
+test-results/
+playwright-report/
+playwright/.cache/
+.traces/
+trace.zip
+*.trace.zip
+*.log
+*.tmp
+
+# IDE / Editor
+.vscode/
+.idea/
+*.code-workspace
+
+# OS-specific
+Thumbs.db

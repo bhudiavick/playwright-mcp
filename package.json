@@ -1,0 +1,12 @@
+{
+  "name": "playwright-ai-copilot",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "npx playwright test --project=chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.43.0",
+    "@types/node": "^24.9.1"
+  }
+}
